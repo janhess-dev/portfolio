@@ -390,7 +390,7 @@ button {
 .hero-background {
     position: absolute;
     inset: 0;
-    background-image: url("JPGs/background_portfolio_face2.jpg");
+    background-image: url("JPGs/background_portfolio_face3.png");
     background-size: cover;
     background-position: center;
     z-index: 0;
@@ -399,7 +399,14 @@ button {
 .hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient( 90deg, rgba(11, 10, 42, 0.96) 0%, rgba(11, 10, 42, 0.88) 32%, rgba(11, 10, 42, 0.58) 58%, rgba(11, 10, 42, 0.18) 100% );
+    background: linear-gradient(
+        90deg,
+        rgba(11, 10, 42, 0.96) 0%,
+        rgba(11, 10, 42, 0.88) 32%,
+        rgba(11, 10, 42, 0.58) 58%,
+        rgba(11, 10, 42, 0.68) 78%,
+        rgba(11, 10, 42, 0.62) 100%
+    );
 }
 
 .glow {
